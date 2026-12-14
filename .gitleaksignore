@@ -1,0 +1,10 @@
+# Gitleaks triage allowlist (DRE-103, 2026-12-14)
+# Fingerprint format: <commit>:<file>:<rule>:<line>
+# Reviewed metadata-only; no secret values in this file. New findings still block merge.
+# If a listed line moves in a future commit, gitleaks will flag the new fingerprint
+# and it must be re-triaged before adding it here.
+
+# Rijksmuseum public API response fixture: pagination pageToken values in
+# data.rijksmuseum.nl search URLs. Public fixture data, not a credential.
+
+d7942edb235075e059d084475876885a7895b72c:server/fixtures/rijks-search-nachtwacht.json:generic-api-key:1
